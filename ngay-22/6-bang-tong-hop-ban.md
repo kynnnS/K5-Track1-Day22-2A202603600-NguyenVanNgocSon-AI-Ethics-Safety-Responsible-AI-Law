@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 5
+- Thành viên và ngành: Nguyễn Văn Ngọc Sơn — Content creator; Đặng Việt Anh — Mobility / autonomous driving
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,14 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Content creator (Nguyễn Văn Ngọc Sơn) | Cao. AI tạo ra chính sản phẩm cuối, ảnh hưởng tới danh dự, quyền với hình ảnh, tài sản và quyền tác giả của người khác, và người bị ảnh hưởng thường không biết, không kịp phản đối trước khi nội dung lan. Rủi ro phụ thuộc vào việc nội dung có được trình bày như sự thật hay không (Snapshot dòng 2) | Misinformation (case 1 Kênh "Ký sự bí mật", Harm Map trường 6) | Giả thuyết: Safety system, vì nguồn mô tả 415 video bịa được đăng nhưng không nhắc tới việc công cụ AI hay nền tảng chặn hoặc gắn nhãn. Nguồn không công bố kiến trúc (case 1, Harm Map trường 4) | Cao với nội dung có người thật, trẻ em, hoặc trình bày như sự thật. Creator duyệt từng sản phẩm trước khi đăng. Nền tảng dùng AI lọc lúc nhập prompt và lúc tải lên, rồi nhân viên kiểm duyệt xem lại nội dung bị gắn cờ trước khi nội dung được đẩy rộng. Kiểm mẫu sau khi đăng. Người duyệt có quyền gạt và phải ghi lý do (Snapshot dòng 4) |
+| Mobility / autonomous driving (Đặng Việt Anh) | Cao. AI trực tiếp quyết định thao tác lái và phanh, ảnh hưởng tính mạng; người đi đường không biết và không phản đối được trước, hậu quả không đảo ngược (Snapshot dòng 2) | Injury (tử vong); phụ: financial loss và legal exposure cho công ty và người vận hành (case 1 Uber, Harm Map trường 6) | Case 1 Uber: Model (không phân loại đúng người đi bộ), khuếch đại ở Safety system (không phanh khẩn cấp) và Giao diện (không báo người giám sát). Có căn cứ từ báo cáo NTSB; cách ghép vào 4 lớp là của tôi (Harm Map trường 4) | Cao. Người giám sát trên xe theo dõi liên tục, có quyền phanh và tiếp quản; đơn vị vận hành xem lại nhật ký và video sau mỗi chuyến; cơ quan cấp phép xét rủi ro trước khi thử nghiệm. Review chỉ là hình thức nếu hệ thống không phanh mà chờ người can thiệp (Snapshot dòng 4) |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Mobility / autonomous driving high stakes hơn. Cả hai ngành đều tự chấm mức Cao, nhưng trong Mobility, AI trực tiếp lái và phanh, và lỗi đã gây tử vong, không đảo ngược được. Cả hai case Mobility đều có Severity Nghiêm trọng, dẫn câu từ báo cáo NTSB. Case 1 của Content creator gây hại thông tin, và Severity chưa đủ dữ liệu để chấm. Theo slide, QĐ 33/2026 có giao thông vận tải trong 6 lĩnh vực rủi ro cao, còn tạo nội dung thì không | Uber ATG xe tự lái đâm người đi bộ ở Tempe (Đặng Việt Anh — Mobility / autonomous driving); Tesla Autopilot đâm sơ mi rơ moóc ở Williston (Đặng Việt Anh — Mobility / autonomous driving); Kênh YouTube "Ký sự bí mật" dùng AI tạo video bịa (Nguyễn Văn Ngọc Sơn — Content creator) |
+| Harm nào hay lặp lại? | Không có harm lens nào chung giữa hai ngành. Mỗi ngành có một lens lặp lại ở cả hai case của mình: Injury trong Mobility, Misinformation trong Content creator. Điểm lặp lại giữa hai ngành là người chịu hại chính **không dùng** sản phẩm: người đi bộ ở case Uber, người xem ở case Ký sự bí mật | Uber ATG xe tự lái đâm người đi bộ ở Tempe (Đặng Việt Anh — Mobility / autonomous driving); Tesla Autopilot đâm sơ mi rơ moóc ở Williston (Đặng Việt Anh — Mobility / autonomous driving); Kênh YouTube "Ký sự bí mật" dùng AI tạo video bịa (Nguyễn Văn Ngọc Sơn — Content creator); CNET đăng bài AI viết có lỗi (Nguyễn Văn Ngọc Sơn — Content creator) |
+| Layer nào hay bắt đầu lỗi? | Safety system xuất hiện ở cả hai ngành: **có căn cứ** ở case Uber (báo cáo NTSB: hệ thống chặn phanh và không có phanh khẩn cấp để giảm nhẹ va chạm), nhưng chỉ là **giả thuyết** ở case Ký sự bí mật. Ở case Uber, lớp bắt đầu lỗi sớm nhất là Model (có căn cứ). Vì một trong hai ngành chỉ có giả thuyết, kết luận "Safety system hay bắt đầu lỗi" cũng chỉ ở mức giả thuyết | Uber ATG xe tự lái đâm người đi bộ ở Tempe (Đặng Việt Anh — Mobility / autonomous driving); Kênh YouTube "Ký sự bí mật" dùng AI tạo video bịa (Nguyễn Văn Ngọc Sơn — Content creator) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | Mobility / autonomous driving cần chặt hơn, vì sai một lần là thương vong, không sửa lại được. Cả hai case Mobility cho thấy một người giám sát là chưa đủ: người giám sát tin tự động hóa quá mức. Vì vậy cần thêm guardrail tự động không chờ người, như phanh khẩn cấp, cảnh báo và giám sát sự chú ý bằng mắt. Content creator cũng cần duyệt trước khi đăng, kiểm mẫu sau khi đăng và gỡ nhanh, nhưng tác hại ở case của ngành này còn sửa hoặc gỡ được | Uber ATG xe tự lái đâm người đi bộ ở Tempe (Đặng Việt Anh — Mobility / autonomous driving); Tesla Autopilot đâm sơ mi rơ moóc ở Williston (Đặng Việt Anh — Mobility / autonomous driving); CNET đăng bài AI viết có lỗi (Nguyễn Văn Ngọc Sơn — Content creator) |
