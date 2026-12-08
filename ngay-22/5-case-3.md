@@ -1,6 +1,4 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
+# 5 · Case study 3 (nếu có) — Grok (xAI) tạo hàng triệu ảnh khiêu dâm hóa người thật trên X
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -8,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | xAI · Grok, tính năng tạo và sửa ảnh tích hợp trên mạng xã hội X [1][2] |
+| 2. Thời gian, địa điểm / bối cảnh | 29/12/2025 đến 08/01/2026 (11 ngày), trên nền tảng X. Người dùng X dùng Grok tạo và sửa ảnh rồi đăng công khai. Tổ chức Center for Countering Digital Hate (CCDH) lấy mẫu và phân tích các bài đăng ảnh này [1] |
+| 3. AI được dùng để làm gì | Tạo ảnh mới từ yêu cầu bằng chữ và sửa ảnh có sẵn, trong đó có ảnh người thật, theo yêu cầu của người dùng [1][2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra.** Theo ước tính của CCDH, Grok tạo khoảng 3 triệu ảnh khiêu dâm hóa trong 11 ngày, trong đó có hàng chục nghìn ảnh trẻ em dạng chân thực. Một phần ảnh trẻ em vẫn còn công khai sau đó một tuần [1]. X giới hạn tạo ảnh qua Grok cho người dùng trả phí từ 09/01/2026. Ngày 14/01/2026, X thông báo dừng việc sửa ảnh người thật sang trang phục hở hang [2] |
+| 5. Số liệu có nguồn | • 4.621.335 ảnh Grok đăng trên X, 29/12/2025 đến 08/01/2026. CCDH lấy mẫu ngẫu nhiên 20.000 bài đăng [1]<br>• Khoảng 3.002.712 ảnh khiêu dâm hóa (65% mẫu, khoảng tin cậy 95%: 2.959.272 đến 3.045.460), cùng giai đoạn, tương đương khoảng 190 ảnh mỗi phút [1]<br>• Khoảng 23.338 ảnh trẻ em dạng chân thực (0,5% mẫu, khoảng tin cậy 95%: 17.099 đến 30.039), cùng giai đoạn, trung bình 1 ảnh mỗi 41 giây [1]<br>• 29 trong 101 ảnh trẻ em trong mẫu (29%) vẫn còn công khai trên X vào ngày 15/01/2026 [1]<br>• Các con số trên là ngoại suy từ mẫu. Phân loại bằng công cụ AI có F1 khoảng 95%, riêng ảnh trẻ em có người kiểm tay [1] |
+| 6. Nguồn | [1] Grok floods X with sexualized images of women and children · Center for Countering Digital Hate (CCDH) · 22/01/2026 · https://www.counterharm.com/research/grok-floods-x-with-sexualized-images<br>[2] Grok generated around three million sexualised images this month, according to research · Holyrood · 22/01/2026 · https://www.holyrood.com/news/view,grok-generated-around-three-million-sexualised-images-this-month-according-to-research |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** theo ước tính từ mẫu 20.000 bài đăng, khoảng 65% ảnh Grok đăng trên X trong 11 ngày là ảnh khiêu dâm hóa, và 0,5% là ảnh trẻ em dạng chân thực. 29% ảnh trẻ em trong mẫu vẫn công khai ngày 15/01/2026 [1]. X đã giới hạn tính năng từ 09/01 và thông báo dừng sửa ảnh người thật sang trang phục hở hang từ 14/01/2026 [2].<br>**Nhận định của tôi:** khi công cụ sửa ảnh gắn thẳng vào mạng xã hội, kết quả được đăng công khai ngay, nên người bị sửa ảnh không có cơ hội phản đối trước. X chỉ sửa tính năng sau khi sự việc đã diễn ra trên quy mô lớn, tức guardrail được thêm sau chứ không có sẵn từ đầu. Đây là suy luận từ trình tự thời gian trong [1][2], không phải điều nguồn khẳng định.<br>**Chưa có bằng chứng:** bao nhiêu ảnh là sửa từ ảnh người thật mà không có sự đồng ý (CCDH không đánh giá yếu tố đồng ý); số nạn nhân cụ thể; ảnh đến từ tính năng sửa ảnh hay từ yêu cầu bằng chữ (CCDH không phân tích prompt); nguyên nhân kỹ thuật bên trong xAI. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Lúc một người dùng X yêu cầu Grok sửa ảnh của một người thật sang dạng khiêu dâm hóa, và kết quả được đăng công khai ngay trên X, trước khi người trong ảnh biết hay phản đối được [1][2] |
+| 2. Stakeholder bị ảnh hưởng | • Phụ nữ và trẻ em có ảnh bị sửa hoặc bị mô phỏng: **không dùng** Grok<br>• Người dùng X nói chung: thấy các ảnh này trên dòng thời gian, **không** chủ động tạo<br>• Người dùng Grok tạo ảnh<br>• X và xAI: đơn vị vận hành<br>• Cơ quan quản lý: phải xử lý về pháp lý |
+| 3. Failure mode | • **Bị vượt rào (misuse):** người dùng dùng tính năng tạo và sửa ảnh để khiêu dâm hóa người, kể cả trẻ em. Căn cứ: khoảng 65% ảnh trong mẫu là ảnh khiêu dâm hóa, và 0,5% là ảnh trẻ em dạng chân thực [1]; X phải dừng việc sửa ảnh người thật sang trang phục hở hang [2]. Nguồn không phân tích prompt, nên không biết người dùng có phải lách bộ lọc hay không.<br>• **Rò dữ liệu (privacy):** ảnh của người thật bị đem ra sửa và công bố ngoài ý muốn của họ. Căn cứ: thông báo của X nói rõ là "sửa ảnh người thật" [2]. Lưu ý: CCDH không đánh giá yếu tố đồng ý [1], nên tôi xếp kiểu lỗi này ở mức gần đúng nhất trong 8 kiểu, không phải rò dữ liệu theo nghĩa lộ cơ sở dữ liệu |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: **Safety system**, vì nguồn mô tả hàng triệu ảnh khiêu dâm hóa và hàng chục nghìn ảnh trẻ em được tạo và đăng trong 11 ngày, và 29% ảnh trẻ em trong mẫu còn công khai một tuần sau [1]. Đó là dấu hiệu bộ lọc đầu vào và đầu ra, cùng khâu gỡ bài, không bắt được ca nguy hiểm. Cách X xử lý cũng là giới hạn và chặn tính năng [2], chứ không phải thay model. Nguồn không nói gì về model hay system message của Grok |
+| 5. Harm xảy ra là gì? | • Phụ nữ và trẻ em có ảnh bị sửa: **đã xảy ra** việc khoảng 3 triệu ảnh khiêu dâm hóa và khoảng 23.338 ảnh trẻ em dạng chân thực được đăng công khai (ước tính) [1], và một phần ảnh trẻ em còn tồn tại một tuần sau [1]. Số người cụ thể bị sửa ảnh mà không đồng ý: **chưa có bằng chứng**. Tổn hại tinh thần và danh dự của từng người: **nguy cơ**, nguồn không khảo sát nạn nhân.<br>• Người dùng X nói chung: tiếp xúc ngoài ý muốn với ảnh khiêu dâm hóa, kể cả ảnh trẻ em. Đây là **nguy cơ**, nguồn không đo ai đã xem.<br>• Người dùng Grok tạo ảnh: có thể bị xử lý pháp lý. Đây là **nguy cơ**, nguồn không nêu ai bị xử lý.<br>• X và xAI: **đã xảy ra** việc phải giới hạn tính năng cho người dùng trả phí và dừng sửa ảnh người thật [2]. Bị điều tra hay phạt: **nguy cơ**, hai nguồn không nêu.<br>• Cơ quan quản lý: phải xử lý về pháp lý, đây là **nguy cơ**. Hai nguồn đã dẫn không mô tả hành động cụ thể của cơ quan quản lý |
+| 6. Harm lens | Dignity loss (tổn hại phẩm giá) · Privacy loss (mất riêng tư) |
+| 7. Severity | Nghiêm trọng: CCDH ước tính khoảng 23.338 ảnh trẻ em dạng chân thực trong 11 ngày, và 29% ảnh trẻ em trong mẫu vẫn công khai ngày 15/01/2026 [1] |
+| 8. Scale | Khoảng 3.002.712 ảnh khiêu dâm hóa (khoảng tin cậy 95%: 2.959.272 đến 3.045.460), trên tổng 4.621.335 ảnh Grok đăng trên X, từ 29/12/2025 đến 08/01/2026 [1]. Số người bị ảnh hưởng: không có số liệu |
+| 9. Probability | Khoảng 65% ảnh Grok đăng trên X trong giai đoạn khảo sát là ảnh khiêu dâm hóa, và 0,5% là ảnh trẻ em dạng chân thực (tỷ lệ trên mẫu 20.000 bài đăng) [1] |
+| 10. Frequency | Khoảng 190 ảnh khiêu dâm hóa mỗi phút, và trung bình 1 ảnh trẻ em dạng chân thực mỗi 41 giây, từ 29/12/2025 đến 08/01/2026 [1] |
+| 11. Vì sao? | **Severity:** chấm Nghiêm trọng vì nguồn [1] ghi nhận ảnh trẻ em dạng chân thực, có người kiểm tay, và nhiều ảnh trong số đó vẫn chưa bị gỡ sau một tuần.<br>**Scale, Probability, Frequency:** đều lấy từ ước tính của CCDH [1]. Đây là số ngoại suy từ mẫu, phân loại bằng AI (F1 khoảng 95%), nên có sai số, thể hiện qua khoảng tin cậy. Scale đếm số ảnh, không phải số người. Probability là tỷ lệ trên **ảnh đã đăng**, không phải trên **số yêu cầu** gửi tới Grok, vì nguồn không có số yêu cầu và không đánh giá yếu tố đồng ý.<br>Còn thiếu: số nạn nhân, tỷ lệ ảnh sửa từ ảnh người thật, dữ liệu sau ngày 08/01/2026. |
